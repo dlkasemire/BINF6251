@@ -40,7 +40,7 @@ The spike protein sequences of four human coronaviruses from UniProt (The UniPro
 | P36334 | HCoV-OC43 | 1,353 |
 | Q0ZME7 | HCoV-HKU1 (isolate N5) | 1,351 |
 
-**How this file was made:** The full UniProt file of 2,287 coronavirus spike glycoproteins was provided by my professor as course data for BINF6251. That file is too large to include and only four of its sequences are used, so I extracted those four into `spike_proteins.fasta` with `extract_spike_proteins.ipynb`, keeping their original UniProt headers and sequences unchanged.
+**How this file was made:** The full UniProt file of 2,287 coronavirus spike glycoproteins was provided by the course instructor for BINF6251. That file is too large to include and only four of its sequences are used, so I extracted those four into `spike_proteins.fasta` with `extract_spike_proteins.ipynb`, keeping their original UniProt headers and sequences unchanged.
 
 **To get the same sequences without the full file:** download each entry from UniProt as FASTA (for example https://rest.uniprot.org/uniprotkb/P0DTC2.fasta) and combine the four into one file.
 
