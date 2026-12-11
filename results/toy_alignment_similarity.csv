@@ -1,0 +1,4 @@
+sequence_a,sequence_b,alignment_score,percent_identity
+TOY1,TOY2,8,100.0
+TOY1,TOY3,9,100.0
+TOY2,TOY3,13,66.7
