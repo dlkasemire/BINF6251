@@ -5,7 +5,7 @@ All files the project needs are in this folder. Nothing needs to be downloaded t
 | File | What it is | Used for |
 | --- | --- | --- |
 | `BLOSUM62.txt` | BLOSUM62 substitution matrix | Scoring every pair of amino acids |
-| `toy.fasta` | Three made-up sequences | Checking the code against hand-worked examples |
+| `toy_data.fasta` | Three made-up sequences | Checking the code against hand-worked examples |
 | `edited_copies.fasta` | A 50-letter piece of the SARS-CoV-2 spike and three edited copies | Testing with a known answer |
 | `spike_proteins.fasta` | Spike proteins of four human coronaviruses | The real run |
 | `extract_spike_proteins.ipynb` | Notebook that made `spike_proteins.fasta` | Only needed to regenerate that file |
@@ -15,7 +15,7 @@ The BLOSUM62 substitution matrix (Henikoff & Henikoff, 1992), exported from Biop
 
 Using Biopython's copy means my scores and Biopython's scores come from exactly the same matrix, so any difference in the score check would come from my code.
 
-## toy.fasta
+## toy_data.fasta
 Three short made-up sequences: `HEAG`, `HAG` and `HEG`. These are the sequences I aligned by hand on paper, so the correct grids, alignments and scores are known. The headers use the same `>xx|NAME|description` layout as UniProt, so the same code reads both. `TOY3` is split over two lines on purpose, to check that the code joins sequence lines correctly.
 
 ## edited_copies.fasta
