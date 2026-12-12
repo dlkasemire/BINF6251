@@ -49,8 +49,8 @@ All code is in one notebook, `aligner/spike_alignment.ipynb`. Each function has 
 
 **Setup:**
 ```
-git clone -b review_copy https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
+git clone -b review_copy https://github.com/dlkasemire/BINF6251.git
+cd BINF6251
 pip install -r requirements.txt
 jupyter notebook aligner/spike_alignment.ipynb
 ```
