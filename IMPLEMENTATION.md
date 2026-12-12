@@ -35,7 +35,7 @@ All code is in one notebook, `aligner/spike_alignment.ipynb`. Each function has 
 * Comparison with Clustal Omega (planned if time allows).
 
 ### Deviations from my pseudocode
-* **Notebook instead of a Python package.** My planned structure had separate `.py` files in `aligner/`. The course asks for Jupyter notebooks, so all functions are in one notebook. This also makes it easy to test each function right after writing it.
+* **Notebook instead of a Python package.** My planned structure had separate `.py` files in `aligner/`. Our instructor encouraged us to work in Jupyter notebooks, so all functions are in one notebook. This also made it easy to test each function right after writing it and helped me keep my work organized.
 * **`percent_identity(aligned_x, aligned_y)`** takes only the two aligned rows. The original lengths are worked out by removing the gaps, so the original sequences do not need to be passed in.
 * **Tie rule in `choose_join_order`.** My pseudocode did not say what to do when two pairs have the same percent identity. This happened in my very first test (see *Initial Observations*), so ties are now broken by the higher alignment score. In code, pairs are compared as `(identity, score)`.
 * **First pair is reused, not aligned again.** `compare_all_pairs` stores each pair's aligned rows, and `progressive_alignment` starts the group from them. Because each pair is stored only once, under the order the names appear in the file, the code checks which way round the pair was stored and swaps the rows if needed.
