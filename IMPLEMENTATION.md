@@ -35,7 +35,7 @@ All code is in one notebook, `aligner/spike_alignment.ipynb`. Each function has 
 * Comparison with Clustal Omega (planned if time allows).
 
 ### Deviations from my pseudocode
-* **Notebook instead of a Python package.** My planned structure had separate `.py` files in `aligner/`. The course asks for Jupyter notebooks, so all functions are in one notebook. This also makes it easy to test each function right after writing it.
+* **Notebook instead of a Python package.** My planned structure had separate `.py` files in `aligner/`. Our instructor encouraged us to work in Jupyter notebooks, so all functions are in one notebook. This also made it easy to test each function right after writing it and helped me keep my work organized.
 * **`percent_identity(aligned_x, aligned_y)`** takes only the two aligned rows. The original lengths are worked out by removing the gaps, so the original sequences do not need to be passed in.
 * **Tie rule in `choose_join_order`.** My pseudocode did not say what to do when two pairs have the same percent identity. This happened in my very first test (see *Initial Observations*), so ties are now broken by the higher alignment score. In code, pairs are compared as `(identity, score)`.
 * **First pair is reused, not aligned again.** `compare_all_pairs` stores each pair's aligned rows, and `progressive_alignment` starts the group from them. Because each pair is stored only once, under the order the names appear in the file, the code checks which way round the pair was stored and swaps the rows if needed.
@@ -49,8 +49,8 @@ All code is in one notebook, `aligner/spike_alignment.ipynb`. Each function has 
 
 **Setup:**
 ```
-git clone -b review_copy https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
+git clone -b review_copy https://github.com/dlkasemire/BINF6251.git
+cd BINF6251
 pip install -r requirements.txt
 jupyter notebook aligner/spike_alignment.ipynb
 ```
@@ -166,4 +166,4 @@ Full details are in `data/README.md`. In short:
 * **Checking results.** Claude ran the same code on the same data on its side, so I could compare my outputs with an independent run. All outputs matched.
 
 **How it influenced the implementation:** 
-Claude made a number of suggestions on what would or wouldn't make sense for my project. All results reported here come from my own runs of the notebook.
+I designed the project, chose the data, and worked with Claude to write the proposal, pseudocode and reports. To understand the algorithm, I worked through the Needleman-Wunsch grid and traceback by hand. Based on my pseudocode, I wrote the initial code for `load_blosum62` and `check_sequence` myself, then worked with Claude to write most of the final code, including the test code, with Claude explaining each part. I ran every test and checked each result against my hand-worked examples and Biopython, ran the edited-copies test at four gap penalties, and ran the clean-clone test of the Quick Start. Claude also suggested the tie rule, reusing the first pair's alignment, the `show_grid` option and the `save_fasta` helper. All results reported here come from my own runs of the notebook.
